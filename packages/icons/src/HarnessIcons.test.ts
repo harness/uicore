@@ -11,4 +11,8 @@ describe('HarnessIcons', () => {
   test('registers the ai-sre-with-dark-text icon', () => {
     expect(HarnessIcons['ai-sre-with-dark-text']).toBeDefined()
   })
+
+  test('registers the clickhouse icon', () => {
+    expect(HarnessIcons.clickhouse).toBeDefined()
+  })
 })

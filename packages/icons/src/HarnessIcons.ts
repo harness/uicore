@@ -566,6 +566,7 @@ import CircleStop from './circle-stop.svg'
 import CisLight from './cis-light.svg'
 import Cis from './cis.svg'
 import ClaudeColor from './claude-color.svg'
+import Clickhouse from './clickhouse.svg'
 import ClipboardAlt from './clipboard-alt.svg'
 import CloudAccounts from './cloud-accounts.svg'
 import CloudCosts from './cloud-costs.svg'
@@ -2558,6 +2559,7 @@ type HarnessIconName =
   | 'cis-light'
   | 'cis'
   | 'claude-color'
+  | 'clickhouse'
   | 'clipboard-alt'
   | 'cloud-accounts'
   | 'cloud-costs'
@@ -4550,6 +4552,7 @@ const HarnessIcons: KVO<ElementType> = {
   'cis-light': CisLight,
   cis: Cis,
   'claude-color': ClaudeColor,
+  clickhouse: Clickhouse,
   'clipboard-alt': ClipboardAlt,
   'cloud-accounts': CloudAccounts,
   'cloud-costs': CloudCosts,
