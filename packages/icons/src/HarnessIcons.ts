@@ -74,6 +74,7 @@ import AiPrimary from './ai-primary.svg'
 import AiSecondary from './ai-secondary.svg'
 import AiSettings from './ai-settings.svg'
 import AiSreMain from './ai-sre-main.svg'
+import AiSreWithDarkText from './ai-sre-with-dark-text.svg'
 import AiTestAutomation from './ai-test-automation.svg'
 import AiVerifyAlt from './ai-verify-alt.svg'
 import AiVerify from './ai-verify.svg'
@@ -2065,6 +2066,7 @@ type HarnessIconName =
   | 'ai-secondary'
   | 'ai-settings'
   | 'ai-sre-main'
+  | 'ai-sre-with-dark-text'
   | 'ai-test-automation'
   | 'ai-verify-alt'
   | 'ai-verify'
@@ -4056,6 +4058,7 @@ const HarnessIcons: KVO<ElementType> = {
   'ai-secondary': AiSecondary,
   'ai-settings': AiSettings,
   'ai-sre-main': AiSreMain,
+  'ai-sre-with-dark-text': AiSreWithDarkText,
   'ai-test-automation': AiTestAutomation,
   'ai-verify-alt': AiVerifyAlt,
   'ai-verify': AiVerify,
