@@ -18,8 +18,8 @@ export default {
   component: InputWithIdentifier
 } as Meta
 
-export const Basic: Story<InputWithIdentifierProps> = args => (
-  <Formik initialValues={{}} onSubmit={noop} formName="inputWithIdentifierForm">
+const Template: Story<InputWithIdentifierProps> = args => (
+  <Formik initialValues={{ name: 'My Step', identifier: 'My_Step' }} onSubmit={noop} formName="inputWithIdentifierForm">
     {formikProps => (
       <Container width={400}>
         <FormikForm>
@@ -30,4 +30,11 @@ export const Basic: Story<InputWithIdentifierProps> = args => (
   </Formik>
 )
 
+export const Basic = Template.bind({})
 Basic.args = {}
+
+export const CreateFlowIdEditable = Template.bind({})
+CreateFlowIdEditable.args = { isIdentifierEditable: true }
+
+export const EditFlowIdLocked = Template.bind({})
+EditFlowIdLocked.args = { isIdentifierEditable: false }

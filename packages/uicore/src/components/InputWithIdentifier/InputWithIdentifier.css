@@ -20,6 +20,19 @@
     overflow: hidden;
     text-overflow: ellipsis;
     color: var(--primary-7);
+
+    /*
+     * NOTE: PIPE-39567 — keep empty Id compact without EditableText minWidth={0}.
+     * A low minWidth can make Blueprint remeasure width in a loop and crash with React #185.
+     * Leave Blueprint's default minWidth (80) for stable measuring; this CSS only zeros the
+     * content span visually so empty Id does not reserve 80px.
+     *
+     * https://github.com/palantir/blueprint/issues/3736
+     * https://github.com/palantir/blueprint/issues/4267
+     */
+    :global(.bp3-editable-text-content) {
+      min-width: 0 !important;
+    }
   }
 
   .idError {

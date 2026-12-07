@@ -122,11 +122,19 @@ export const InputWithIdentifier: React.FC<InputWithIdentifierProps> = props => 
           interactionKind={PopoverInteractionKind.HOVER}
           hoverOpenDelay={500}
           disabled={!identifier || identifier.length < 10}>
+          {/*
+           * NOTE: PIPE-39567 — do not set minWidth={0} on EditableText.
+           * A low minWidth can make Blueprint remeasure width in a loop and crash with React #185.
+           * Leave Blueprint's default minWidth (80) for stable measuring.
+           * Empty Id still looks compact via CSS min-width:0 on .bp3-editable-text-content.
+           *
+           * https://github.com/palantir/blueprint/issues/3736
+           * https://github.com/palantir/blueprint/issues/4267
+           */}
           <EditableText
             maxLength={maxInput}
             disabled={!isIdentifierEditable}
             placeholder=""
-            minWidth={0}
             value={identifier}
             isEditing={editable}
             onConfirm={() => setEditable(false)}
