@@ -15,4 +15,14 @@ describe('HarnessIcons', () => {
   test('registers the clickhouse icon', () => {
     expect(HarnessIcons.clickhouse).toBeDefined()
   })
+
+  test('registers the netlify icon', () => {
+    expect(HarnessIcons.netlify).toBeDefined()
+  })
+
+  test('registers the vercel step icons', () => {
+    expect(HarnessIcons['vercel-rollback']).toBeDefined()
+    expect(HarnessIcons['vercel-fetch-edge-config']).toBeDefined()
+    expect(HarnessIcons['vercel-update-edge-config']).toBeDefined()
+  })
 })

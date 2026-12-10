@@ -1365,6 +1365,7 @@ import NavUserProfileHover from './nav-user-profile-hover.svg'
 import NavUserProfileSelected from './nav-user-profile-selected.svg'
 import NavUserProfile from './nav-user-profile.svg'
 import NavWorkspaces from './nav-workspaces.svg'
+import Netlify from './netlify.svg'
 import Network from './network.svg'
 import NewArtifact from './new-artifact.svg'
 import NewDecoration from './new-decoration.svg'
@@ -1971,6 +1972,7 @@ import Variables from './variables.svg'
 import Vector from './vector.svg'
 import VeeCodeKong from './vee-code-kong.svg'
 import VercelFetchEdgeConfig from './vercel-fetch-edge-config.svg'
+import VercelRollback from './vercel-rollback.svg'
 import VercelUpdateEdgeConfig from './vercel-update-edge-config.svg'
 import Vercel from './vercel.svg'
 import VertexAi from './vertex-ai.svg'
@@ -3358,6 +3360,7 @@ type HarnessIconName =
   | 'nav-user-profile-selected'
   | 'nav-user-profile'
   | 'nav-workspaces'
+  | 'netlify'
   | 'network'
   | 'new-artifact'
   | 'new-decoration'
@@ -3964,6 +3967,7 @@ type HarnessIconName =
   | 'vector'
   | 'vee-code-kong'
   | 'vercel-fetch-edge-config'
+  | 'vercel-rollback'
   | 'vercel-update-edge-config'
   | 'vercel'
   | 'vertex-ai'
@@ -5351,6 +5355,7 @@ const HarnessIcons: KVO<ElementType> = {
   'nav-user-profile-selected': NavUserProfileSelected,
   'nav-user-profile': NavUserProfile,
   'nav-workspaces': NavWorkspaces,
+  netlify: Netlify,
   network: Network,
   'new-artifact': NewArtifact,
   'new-decoration': NewDecoration,
@@ -5957,6 +5962,7 @@ const HarnessIcons: KVO<ElementType> = {
   vector: Vector,
   'vee-code-kong': VeeCodeKong,
   'vercel-fetch-edge-config': VercelFetchEdgeConfig,
+  'vercel-rollback': VercelRollback,
   'vercel-update-edge-config': VercelUpdateEdgeConfig,
   vercel: Vercel,
   'vertex-ai': VertexAi,
