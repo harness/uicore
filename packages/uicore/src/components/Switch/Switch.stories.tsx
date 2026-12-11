@@ -43,12 +43,16 @@ export default {
   decorators: [Story => <Story />]
 } as Meta
 export const Basic: Story<SwitchProps> = args => {
+  const componentArgs = { ...args, tooltipProps: undefined }
+
   return (
     <>
-      <Switch label="Not Selected" {...args} />
-      <Switch label="Selected" checked {...args} />
-      <Switch label="Disabled" disabled {...args} />
-      <Switch label="Disabled and Selected" disabled checked {...args} />
+      <Switch label="Not Selected" {...componentArgs} />
+      <Switch label="Selected" checked {...componentArgs} />
+      <Switch label="Disabled" disabled {...componentArgs} />
+      <Switch label="Disabled and Selected" disabled checked {...componentArgs} />
     </>
   )
 }
+
+Basic.argTypes = { tooltipProps: { control: false } }
