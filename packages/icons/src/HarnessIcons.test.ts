@@ -20,6 +20,10 @@ describe('HarnessIcons', () => {
     expect(HarnessIcons.netlify).toBeDefined()
   })
 
+  test('registers the vegaload logo', () => {
+    expect(HarnessIcons['vegaload-logo']).toBeDefined()
+  })
+
   test('registers the vercel step icons', () => {
     expect(HarnessIcons['vercel-rollback']).toBeDefined()
     expect(HarnessIcons['vercel-fetch-edge-config']).toBeDefined()

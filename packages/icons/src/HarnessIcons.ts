@@ -1971,6 +1971,7 @@ import VariablesBlue from './variables-blue.svg'
 import Variables from './variables.svg'
 import Vector from './vector.svg'
 import VeeCodeKong from './vee-code-kong.svg'
+import VegaloadLogo from './vegaload-logo.svg'
 import VercelFetchEdgeConfig from './vercel-fetch-edge-config.svg'
 import VercelRollback from './vercel-rollback.svg'
 import VercelUpdateEdgeConfig from './vercel-update-edge-config.svg'
@@ -3966,6 +3967,7 @@ type HarnessIconName =
   | 'variables'
   | 'vector'
   | 'vee-code-kong'
+  | 'vegaload-logo'
   | 'vercel-fetch-edge-config'
   | 'vercel-rollback'
   | 'vercel-update-edge-config'
@@ -5961,6 +5963,7 @@ const HarnessIcons: KVO<ElementType> = {
   variables: Variables,
   vector: Vector,
   'vee-code-kong': VeeCodeKong,
+  'vegaload-logo': VegaloadLogo,
   'vercel-fetch-edge-config': VercelFetchEdgeConfig,
   'vercel-rollback': VercelRollback,
   'vercel-update-edge-config': VercelUpdateEdgeConfig,
