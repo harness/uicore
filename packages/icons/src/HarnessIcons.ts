@@ -1298,6 +1298,7 @@ import MarkAsFailed from './mark-as-failed.svg'
 import MarkAsFailureInverse from './mark-as-failure-inverse.svg'
 import MarkAsFailure from './mark-as-failure.svg'
 import MarkFailedChangsetRun from './mark-failed-changset-run.svg'
+import MarkSuccessEndExecution from './mark-success-end-execution.svg'
 import MavenRepositoryType from './maven-repository-type.svg'
 import MaximizeButton from './maximize-button.svg'
 import Mcp from './mcp.svg'
@@ -3294,6 +3295,7 @@ type HarnessIconName =
   | 'mark-as-failure-inverse'
   | 'mark-as-failure'
   | 'mark-failed-changset-run'
+  | 'mark-success-end-execution'
   | 'maven-repository-type'
   | 'maximize-button'
   | 'mcp'
@@ -5290,6 +5292,7 @@ const HarnessIcons: KVO<ElementType> = {
   'mark-as-failure-inverse': MarkAsFailureInverse,
   'mark-as-failure': MarkAsFailure,
   'mark-failed-changset-run': MarkFailedChangsetRun,
+  'mark-success-end-execution': MarkSuccessEndExecution,
   'maven-repository-type': MavenRepositoryType,
   'maximize-button': MaximizeButton,
   mcp: Mcp,
